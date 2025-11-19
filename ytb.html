@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <title> ĐỒNG HỒ</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<div> 
+    <div id="wrapper">   
+    <header>             
+      <nav> 
+        <div id="logodep"> <b href="" class="logo">
+            <img src="/imagecuanien/logodep.webp" alt="">
+        </b></div>
+        <ul>
+            <div class="pay" id="paycontainer">
+                
+                <form id="shipping-form">
+                    <h2>Thông tin Địa chỉ Nhận hàng</h2>
+                    <div class="form-group">
+                        <label for="name">Họ và Tên:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Số điện thoại:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Địa chỉ:</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">Thành phố:</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="postal-code">Mã bưu chính:</label>
+                        <input type="text" id="postal-code" name="postal-code" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="country">Quốc gia:</label>
+                        <input type="text" id="country" name="country" required>
+                    </div>
+                    <button type="submit">Xác nhận</button>
+                </form>
+            </div>
+            <div id="loginContainer" class="login">   
+                    <div class="login__container">
+
+                      <form>
+                        <h1>Đăng Nhập</h1>
+                        <h5>Tên tài khoản</h5>
+                        <input type="text" class="input-login-username" />
+                        <h5>Password</h5>
+                        <input type="password" class="input-login-password" />
+                        <button type="submit" class="login__signInButton">Đăng Nhập</button>
+                        
+                      </form>
+                      
+                    </div>
+                        <div class="signup">
+                                <div class="signup__container">
+                                <form action="">
+                                <h1>Đăng Ký</h1>
+                                <h5>Tên tài khoản</h5>
+                                <input type="text" class="input-signup-username" />
+                                <h5>Password</h5>
+                                <input type="password" class="input-signup-password" />
+                                <button type="submit" class="signup__signInButton">Đăng Ký</button>              
+                          </form>
+                          
+                        </div>
+                      </div>                                  
+            </div>
+
+            <div id="header">
+                
+                <div id="menu">
+                    <div class="item">
+                        <a href="">Cửa hàng</a>
+                        <div class="submenu">
+                            <a href="" id="hinhanh1">Hình ảnh</a>
+                            <a href="" id="tintuc1">Tin tức</a>
+                            <a href="" id="home-link">Giới thiệu</a>
+                            <a href="" id="timkiem1">Tìm kiếm</a>
+                            <a href="" id="binhluan1">Bình luận</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <a href="">Sản phẩm</a>
+                        <div class="submenu">
+                            <a href="" id="home-linkss">Sản phẩm hot</a>
+                            <a href="" id="sanphamcu1">Sản phẩm cũ</a>
+                            <a href="" id="sanphammoi1">Sản phẩm mới ra mắt</a>
+                            <a href="">Khuyến mãi</a>
+                        </div>
+                    </div>               
+                    <div class="item">
+                        <a href="">Liên hệ</a>
+                        <div class="submenu">
+                            <a href="" id="lienhe1">Email</a>
+                            <a href=""id="">Số điện thoại</a>
+                            <a href=""id="">Facebook</a>
+                            <a href=""id="">Zalo</a>
+                        </div>
+                    </div>
+                        <div class="item">
+                        <a href="">Menu</a>
+                            <div class="submenu">
+                                <a href="">Phổ biến nhất</a>
+                                <a href="">Hàng cao cấp</a>
+                                <a href="">Các hãng khác</a>
+                                <a href="">Phân loại đồng hồ</a>
+                                <a href="">Phong cách</a>
+                            </div>
+                        </div>
+                    </div>   
+            </div>    
+        </ul>
+        <div class="cart-icon">
+            <p><i class="fa-solid fa-cart-shopping"></i><span>0</span><sup>đ</sup></p>
+        </div> 
+        <div class="login-icon">
+            <!-- Tên đăng nhập sẽ được hiển thị ở đây -->
+            <span class="username-display"></span>
+        <div class="item">
+        <a href="#" onclick="toggleActiveLogin()"><i class="fas fa-user"></i>
+        </a>
+        </div>   <!-- Các phần tử khác -->
+    </div>
+    
+    <div class="pay-icon " id="paycontainer"> 
+    <div class="item">
+        <a href="#" onclick="toggleActivepay()"><i class="fa-solid fa-money-check-dollar"></i></a>
+        </div>
+    </div>
+      </nav>
+    </header>
+</div>  
+<!-------liderrrr dẹp nhất             =================-->
+<section class="slider">
+    <div class="container">
+        <div class="slider-content">
+            <div class="slider-content-left">
+               <div class="slider-content-left-top-container">
+
+                    <div class="slider-content-left-top">
+                    <a href="#"><img src="./imagecuanien/bannerdep7.webp"alt=""></a>
+                    <a href="#"><img src="./imagecuanien/bannerdep2.webp"alt=""></a>
+                    <a href="#"><img src="./imagecuanien/bannerdep1.webp"alt=""></a>
+                    <a href="#"><img src="./imagecuanien/bannerdep8.webp"alt=""></a>
+                    <a href="#"><img src="./imagecuanien/bannerdep6.webp"alt=""></a>     
+                    </div>
+                            <div class="slider-content-left-top-btn"> 
+                                <i class="fa-solid fa-chevron-left"></i>
+                                <i class="fa-solid fa-chevron-right "></i>
+                            </div>
+                </div>
+                <div class="slider-content-left-bottom">
+                    <li class="active">Sự kiện sale 1</li>
+                    <li>Sự kiện sale 2</li>
+                    <li>Sự kiện sale 3</li>
+                    <li>Sự kiện sale 4</li>
+                    <li>Sự kiện sale 5</li>
+                </div>
+            </div>
+            
+            
+        </div>
+    </div>
+</section>
+<!----------------------------------->
+<!------------------------------ đặt hàn------------------->
+    <!-- Danh sách sản phẩm sẽ được hiển thị ở đây -->
+<div id="sanpham">
+<section class="productss">
+       
+    <div class="search-bar">
+        <h3>CÁC MẶT HÀNG HOT CỦA CỬA HÀNG</h3>
+        <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm...">
+    </div>   
+    <div class="container">
+        <div class="slider-product-one-content-container">
+                        <div class="slider-product-one-content-btn"> 
+                            <i class="fa-solid fa-chevron-left fa-solid fa-chevron-left-two"></i>
+                            <i class="fa-solid fa-chevron-right fa-solid fa-chevron-right-two "></i>
+                        </div>                        
+            <div class="products-items" >
+            <div class="products-item">
+                <img src="./imagecuanien/03.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>600.000</span><sup>đ</sup></p>
+                    <p><span>1.800.000</span><sup>đ</sup></p>
+                    <h1 >Rolex  200</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/014.webp" alt="">
+                <div class="products-item-text">
+                    
+                    <p><span>650.000</span><sup>đ</sup></p>
+                    <p><span>2.280.000</span><sup>đ</sup></p>
+                    <h1 >Rolex  201</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/013.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>700.000</span><sup>đ</sup></p>
+                    <p><span>2.990.000</span><sup>đ</sup></p>
+                    <h1 >Rolex  202</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/012.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>720.000</span><sup>đ</sup></p>
+                    <p><span>3.000.000</span><sup>đ</sup></p>
+                    <h1 >Rolex  203</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/011.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>820.000</span><sup>đ</sup></p>
+                    <p><span>3.280.000</span><sup>đ</sup></p>
+                    <h1 >Rolex  204</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/010.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>840.000</span><sup>đ</sup></p>
+                    <p><span>3.590.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2005</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/09.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>860.000</span><sup>đ</sup></p>
+                    <p><span>3.990.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2006</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/08.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>870.000</span><sup>đ</sup></p>
+                    <p><span>3.800.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2007</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/07.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>880.000</span><sup>đ</sup></p>
+                    <p><span>4.080.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2008</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/06.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>900.000</span><sup>đ</sup></p>
+                    <p><span>4.180.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2009</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/05.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>920.000</span><sup>đ</sup></p>
+                    <p><span>4.280.000</span><sup>đ</sup></p>
+                    <h1 >Rolex aspide 2010</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/015.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>920.000</span><sup>đ</sup></p>
+                    <p><span>4.400.000</span><sup>đ</sup></p>
+                    <h1 >Rolex 2011</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/016.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>930.000</span><sup>đ</sup></p>
+                    <p><span>4.580.000</span><sup>đ</sup></p>
+                    <h1 >Rolex 2012</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/017.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>950.000</span><sup>đ</sup></p>
+                    <p><span>4.880.000</span><sup>đ</sup></p>
+                    <h1 >Rolex 2013</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            <div class="products-item">
+                <img src="./imagecuanien/018.webp" alt="">
+                <div class="products-item-text">
+                    <p><span>999.000</span><sup>đ</sup></p>
+                    <p><span>5.580.000</span><sup>đ</sup></p>
+                    <h1 >Rolex 2014</h1>
+                </div>
+                <button> Thêm vào giỏ hàng</button>
+            </div>
+            </div>
+    </div>
+
+    </div>
+</section>
+</div>
+<section class="cart">
+<i class="fa-solid fa-square-xmark"></i>
+<h2>Cart</h2>
+<form action="">
+    <table>
+        <thead>
+            <tr>
+                <th>Sản phẩm</th>
+                <th>Giá</th>
+                <th>SL</th>
+                <th>Chọn</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!--<tr>
+                <td style="display: flex;align-items: center;"><img style="width: 70px;" src="1.jpg" alt="">đồng hồ 1</td>
+                <td><p><span>320.000</span><sup>đ</sup></p></td>
+                <td><input style="width: 30px; outline: none;" type="number" value="1" min="1"></td>
+                <td style="cursor: pointer;">Xóa</td>
+            </tr>
+            <tr>
+                <td style="display: flex;align-items: center;"><img style="width: 70px;" src="9.jpg" alt="">đồng hồ 1</td>
+                <td><p><span>320.000</span><sup>đ</sup></p></td>
+                <td><input style="width: 30px; outline: none;" type="number" value="1" min="1"></input>
+                <td style="cursor: pointer;">Xóa</td>
+                -->
+            </tbody>
+        </table>
+                <div style="text-align: right;" class="price-total">
+                    <p style="font-weight: bold;" >Tổng tiền: <span>0</span><sup>đ</sup></p>
+                </div>
+                <button id="buttondon" >Chốt đơn</button>
+                
+            </form>
+        </section>
+  
+ 
+
+
+    
+    <!-----------------------------------------------slider-->
+    
+    <!--phần tin tức ===================================-->
+    <section id="news-container">
+        <div class="container">
+        <div class="news-item">
+            <h5>Trang Tin Tức Hàng Ngày</h5>
+            <img src="./imagecuanien/tintuc.webp" alt="Tin tức 1">
+            <div class="news-content">
+                <h2>Casio Edifice X Honda | Các mẫu đồng hồ Honda Racing Phiên Bản Giới Hạn</h2>
+                <p>Đồng hồ Casio Edifice và Honda đều là những thương hiệu lớn, nổi tiếng của Nhật Bản.
+                     Cú bắt tay của hai thương hiệu này đã đem đến cho thị trường đồng hồ những sự bùng 
+                     nổ nhất định về một dòng đồng hồ thể thao mạnh mẽ với công nghệ đỉnh cao. Khám phá 
+                     ngay về những câu chuyện và mẫu mã nổi bật xoay quanh sự hợp tác giữa hai thương hiệu này.</p>
+                <p class="date">Ngày đăng: 12/05/2024</p>
+            </div>
+        </div>
+        <div class="news-item">
+            <img src="./imagecuanien/tintuc1.webp" alt="Tin tức 2">
+            <div class="news-content">
+                <h2>Đồng hồ LOBINNI của nước nào? 3 mẫu giống Lobinni rẻ nên mua</h2>
+                <p>Bạn băn khoăn “Đồng hồ LOBINNI của nước nào?” 
+                    Nếu bạn đang muốn tìm hiểu chất lượng đồng hồ thời trang có mức giá không quá đắt
+                     đến từ thương hiệu này, hãy theo dõi ngay bài viết sau đây. WatchStore đã tổng
+                      hợp những thông tin liên quan và gợi ý thêm một số mẫu sản phẩm tương tự với
+                       giá rẻ để bạn tham khảo.</p>
+                <p class="date">Ngày đăng: 10/05/2024</p>
+            </div>
+        </div>
+    </div>
+    </section>
+    <div id="sanphammoi0">
+    <section class="new-products">
+        <h2>Sản phẩm mới</h2>
+        <div class="product-item">
+            <img src="./imagecuanien/tintuc2.webp" alt="">
+            <h3>Casio - Nam AE-1200WHD-1AVDF Size 45 X 42.1 Mm</h3>
+            <p>Mô tả ngắn về sản phẩm mới 1.</p>
+            <p class="price">Giá: 500.000 VND</p>
+            <h4>Mua ngay</h4>
+        </div>
+        <div class="product-item">
+            <img src="./imagecuanien/tintuc4.webp" alt="Sản phẩm mới 2">
+            <h3>Tissot - Nam T086.408.22.036.00 Size 41mm</h3>
+            <p>Mô tả ngắn về sản phẩm mới 2.</p>
+            <p class="price">Giá: 600.000 VND</p>
+            <h4>Mua ngay</h4>
+        </div>
+        
+    </section>
+</div>
+
+    <!---------sản phẩm phụ               -->
+    <div id="sanphamcu">
+     <ul class="wp-products">
+            <h2>CÁC SẢN PHẨM TRƯNG BÀY GIÁ RẺ</h2>
+            <div class="slider-product-one-content-container">
+                <div class="slider-product-one-content-btn"> 
+                    <i class="fa-solid fa-chevron-left fa-solid fa-chevron-left-two"></i>
+                    <i class="fa-solid fa-chevron-right fa-solid fa-chevron-right-two "></i>
+                </div>
+            <li id="list-products">
+                <div class="products-item">
+                    <img src="./imagecuanien/10.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>120.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest one</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div><div class="products-item">
+                    <img src="./imagecuanien/11.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>220.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest 2012</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div><div class="products-item">
+                    <img src="./imagecuanien/12.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>299.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest 2013</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div><div class="products-item">
+                    <img src="./imagecuanien/013.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>399.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest 2021</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div><div class="products-item">
+                    <img src="./imagecuanien/014.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>399.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest 2022</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div>
+                <div class="products-item">
+                    <img src="./imagecuanien/015.webp" alt="">
+                    <div class="products-item-text">
+                        <p><span>399.000</span><sup>đ</sup></p>
+                        <h1 >Bonnest 2023</h1>
+                    </div>
+                    <button> Thêm vào giỏ hàng</button>
+                </div>
+            </li>
+            <div class="list-page">
+                <div class="item">
+                    <a href="">1</a>
+                </div>
+                <div class="item">
+                    <a href="">2</a>
+                </div>
+                <div class="item">
+                    <a href="">3</a>
+                </div>
+                <div class="item">
+                    <a href="">4</a>
+                </div>
+            </div>
+        </ul>
+    </div>
+        </ul>
+    </div>
+<!-------------------đây là-->
+
+    <!----------------banner-->
+    <div id="banner">
+        <div class="box-left">
+            <h2> 
+                <span>WATCH STORE</span>
+                 <br>
+                <span>ĐỒNG HỒ CHÍNH HÃNG</span>
+            </h2>
+            <p>Được thành lập vào năm 2021, trải qua hơn 2 năm hoạt động và phát triển,
+                WatchStore đã trở thành đại lý ủy quyền cho rất nhiều thương hiệu Nhật Bản 
+            và Hà Lan bán đồng hồ chính hãnh  </p>
+            <p>Chính sách bảo hành cả đời lỗi 1 đổi 1 trong vòng 30 ngày với nhiều ưu đãi 
+                hấp dẫn đối với khách hàng mới và chính sách sữa chứa thay dây miễn phí cho khách hàng cũ
+                cũng đáng được quan tâm
+            </p>
+            <button>Xem thêm</button>
+                </div>
+                
+                <div class="box-right">
+                    <img src="./imagecuanien/01.webp" alt="">
+                    <img src="./imagecuanien/010.webp" alt="">
+                    <img src="./imagecuanien/016.webp" alt="">
+            </div>
+            <div class="to-bottom">
+                <a src="15.webp" alt="">
+                </a>
+            </div>
+        </div>
+        <!------lider ảnh cửa hàng nè             -->
+       
+        <section id="cuahang">
+            <h2>WatchStore Hân Hạnh được phục vụ quý khách hàng</h2>
+            <div class="store-images" id="store-images">
+           
+            <!-- Hình ảnh sẽ được thêm vào đây -->
+                <img src="./imagecuanien/cuahanh.webp" alt="Image 1">
+                <img src="./imagecuanien/cuahanh1.webp" alt="Image 2">
+                <img src="./imagecuanien/cuahanh4.webp" alt="Image 3">
+                <img src="./imagecuanien/cuahanh3.webp" alt="Image 3">
+            <!-- Thêm hình ảnh khác tương tự -->
+                </div>
+        </section>
+
+    <div id="binhluan">
+        <div class="comment-section">
+            <h2>Bình Luận của Khách Hàng</h2>
+            <div class="comment-form">
+                <textarea id="comment-text" placeholder="Nhập bình luận của bạn"></textarea>
+                <button id="submit-comment">Gửi</button>
+            </div>
+            <div class="comment-list" id="comment-list">
+                <!-- Bình luận sẽ được thêm vào đây -->
+            </div>
+        </div>
+    </div>
+        <!------ day là phần search của khách hàng-->
+
+        <div id="timkiem">
+        <div class="pos11-dtags">
+			<div class="containera">
+				<div class='block_tags tags-_tags tags_0 block'  id = "block_id_162" ><div class="dtags">
+    <p class="title">Tìm kiếm nhiều</p>
+                <a href="https://www.watchstore.vn/tim-kiem/đồng hồ carnival của nước nào" title="đồng hồ carnival của nước nào">đồng hồ carnival của nước nào</a>
+                <a href="/dong-ho-casio-edifice-chinh-hang-c1" title="casio edifice">Casio edifice</a>
+                <a href="/dong-ho-gshock-chinh-hang-c1" title="gshock">Gshock</a>
+                <a href="/dong-ho-casio-mtp-chinh-hang-c1" title="casio mtp">Casio mtp</a>
+                <a href="/dong-ho-casio-sheen-chinh-hang-c1" title="casio sheen">Casio sheen</a>
+                <a href="/dong-ho-baby-g-chinh-hang-c1" title="casio baby-g">Casio baby-g</a>
+                <a href="/dong-ho-casio-ltp-chinh-hang-c1" title="casio ltp">Casio ltp</a>
+                <a href="/dong-ho-casio-protrek-chinh-hang-c1" title="casio protrek">Casio protrek</a>
+                <a href="/dong-ho-orient-star-chinh-hang-c1" title="orient star">Orient star</a>
+                <a href="/dong-ho-orient-sun-and-moon-chinh-hang-c1" title="orient sun and moon">Orient sun and moon</a>
+                <a href="/dong-ho-orient-sk-chinh-hang-c1" title="orient sk">Orient sk</a>
+                <a href="/dong-ho-orient-bambino-chinh-hang-c1" title="orient bambino">Orient bambino</a>
+                <a href="/dong-ho-orient-caballero-c1" title="orient caballero">Orient caballero</a>
+                <a href="/dong-ho-orient-star-open-heart-chinh-hang-c1" title="orient star open heart">Orient star open heart</a>
+                <a href="/dong-ho-seiko-5-chinh-hang-c1" title="seiko 5">Seiko 5</a>
+                <a href="/dong-ho-seiko-presage-chinh-hang-c1" title="seiko presage">Seiko presage</a>
+                <a href="/dong-ho-seiko-solar-chinh-hang-c1" title="seiko solar">Seiko solar</a>
+                <a href="/dong-ho-seiko-chronograph-chinh-hang-c1" title="seiko chronograph">Seiko chronograph</a>
+                <a href="/dong-ho-seiko-kinetic-chinh-hang-c1" title="seiko kinetic">Seiko kinetic</a>
+                <a href="/dong-ho-citizen-eco-drive-chinh-hang-c1" title="citizen eco drive">Citizen eco drive</a>
+                    </div>
+                </div>
+            </div>
+		</div>
+    </div>
+        <footer>
+            <div class="footer-container">
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#" >Tin tức</a></li>
+                        <li><a href="#" >Giới thiệu</a></li>
+                        <li><a href="#" >Sản phẩm</a></li>
+                        <li><a href="#" >Tìm kiếm nhiều</a></li>
+                        <li><a href="#" >Điều khoản sử dụng</a></li>
+                    </ul>
+                   
+                    <div class="flex__item2 footer__column wow fadeInUp">
+						<div class="footer__contact ">
+							<div class="footer__phoner">
+								<div class="footer__title">LIÊN HỆ HỖ TRỢ</div>
+								<a href="tel:093 189 2222" title="093 189 2222">Hotline 1: 093 189 2222</a>
+								<a href="tel:097 189 3333" title="093 189 2222">Hotline 2: 097 189 3333</a>
+								<a href="tel:096 139 5555" title="093 189 2222">Hotline 3: 096 139 5555</a>
+								<a href="mailto:watchstore.donghothat@gmail.com" title="093 189 2222">Email: watchstore.donghothat@gmail.com</a>
+							</div>
+						</div>
+                </div>
+                <div id="lienhe">
+                <div class="contact-info">
+                    <p>Địa chỉ: 123 Đường Lê Duẫn, Thành phố BMT</p>
+                    <p>Số điện thoại: 0826 596 019</p>
+                    <p>Email: info@example.com</p>
+                </div>
+            </div>
+            </div>
+            <div class="copyright">
+                <p>Copyright © 2024 - WatchStore.</p>
+            </div>
+        </footer>
+    <script src="style.js"></script>
+
+</body>
+
+</html>
